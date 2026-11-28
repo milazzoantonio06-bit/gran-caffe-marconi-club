@@ -1,0 +1,14 @@
+{
+  "name": "Gran Caffè Marconi Club",
+  "short_name": "Marconi Club",
+  "lang": "it-IT",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f1e8",
+  "theme_color": "#3b241b",
+  "description": "Il programma fedeltà del Gran Caffè Marconi.",
+  "icons": [
+    { "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
